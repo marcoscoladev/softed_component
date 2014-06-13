@@ -99,11 +99,8 @@ def test_remove():
 
     slt = SortedList([1, 2, 2, 2, 3, 3, 5], load=4)
 
-    slt.discard(6)
+    slt.remove(2)
     slt._check()
-    slt.discard(4)
-    slt._check()
-    slt.discard(2)
 
     assert all(tup[0] == tup[1] for tup in zip(slt, [1, 2, 2, 3, 3, 5]))
 
