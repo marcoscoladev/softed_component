@@ -86,22 +86,9 @@ implementation in sortedcontainers is faster even than the C-implementation
 counterparts. Where it lacks, performance is generally on the same magnitude.
 
 Because sortedcontainers is implemented in pure-Python, its performance depends
-directly on the Python runtime. SortedContainers was primarily developed, tested
-and benchmarked on CPython 2.7, specifically build:
-
-::
-
-    Python 2.7 (r27:82525, Jul 4 2010, 09:01:59) [MSC v.1500 32 bit (Intel)] on
-    win32
-
-Therefore, for each benchmark below two graphs are shown. The first compares the
-performance of sortedcontainers running on CPython 2.7 against competing
-implementations. The second displays a performance comparison of
-sortedcontainers running on the CPython 2.7, CPython 3.4 and PyPy 2.2
-runtimes. In general CPython 3.4 is about half the speed of CPython 2.7. The
-PyPy 2.2 runtime displays much more variability due to its JIT-ed nature. Once
-the just-in-time compiler optimizes the code, performance is often several to
-tens of times faster.
+directly on the Python runtime. A :doc:`runtime performance
+comparison<performance-runtime>` is also included with data from popular
+runtimes.
 
 A couple final notes about the graphs below. Missing data indicates the
 benchmark either took too long or failed. The set operations with tiny, small,
