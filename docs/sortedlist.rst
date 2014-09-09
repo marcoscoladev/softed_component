@@ -92,16 +92,17 @@ SortedList
    .. _SortedList.__add__:
    .. method:: L + k
 
-      Return a new sorted list extended by appending all elements from
-      *k*. Raises a :exc:`ValueError` if the sort order would be violated.
+      Return a new sorted list containing all the elements in *L* and
+      *k*. Elements in *k* do not need to be properly ordered with respect to
+      *L*.
 
       :rtype: :class:`SortedList`
 
    .. _SortedList.__iadd__:
    .. method:: L += k
 
-      Increase the length of the list by appending all elements from *k*. Raises
-      a :exc:`ValueError` if the sort order would be violated.
+      Update *L* to include all values in *k*. Elements in *k* do not
+      need to be properly ordered with respect to *L*.
 
    .. method:: reversed(L)
 
@@ -151,6 +152,13 @@ SortedList
       Return the number of occurrences of *value* in the list.
 
       :rtype: :class:`int`
+
+   .. _SortedList.copy:
+   .. method:: L.copy()
+
+      Return a shallow copy of the sorted list.
+
+      :rtype: :class:`SortedList`
 
    .. _SortedList.discard:
    .. method:: L.discard(value)
