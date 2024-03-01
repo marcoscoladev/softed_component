@@ -45,6 +45,8 @@ testing has 100% coverage with unit tests and hours of stress.
 
 """
 
+import utils.transport
+import utils.session
 from .sorteddict import (
     SortedDict,
     SortedItemsView,
